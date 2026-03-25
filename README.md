@@ -80,7 +80,7 @@ Server starts at `http://localhost:8080`
 
 | Method | Endpoint | Body | Description |
 |--------|----------|------|-------------|
-| `POST` | `/create` | `{"rollno":101,"name":"Rahul","email":"r@mail.com"}` | Create student |
+| `POST` | `/create` | `{"rollno":101,"name":"Vikas","email":"vikas.rajput@mail.com"}` | Create student |
 | `GET` | `/read` | — | Get all students |
 | `GET` | `/byId/{id}` | — | Get student by roll no |
 | `PUT` | `/by/{id}` | `{"name":"...","email":"..."}` | Update student |
